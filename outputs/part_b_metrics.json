@@ -1,0 +1,182 @@
+{
+  "selected": "forest",
+  "threshold": 0.30000000000000004,
+  "models": {
+    "logistic": {
+      "params": {
+        "model__C": 100
+      },
+      "cv_f1": 0.5073073164050608,
+      "cv_std": 0.03516537029933597,
+      "threshold": 0.20000000000000004,
+      "val_cost": 56400
+    },
+    "forest": {
+      "params": {
+        "model__max_depth": 8,
+        "model__max_features": 5,
+        "model__n_estimators": 100
+      },
+      "cv_f1": 0.43854471624586566,
+      "cv_std": 0.06136482318502486,
+      "threshold": 0.30000000000000004,
+      "val_cost": 53100
+    }
+  },
+  "test": {
+    "tn": 310,
+    "fp": 67,
+    "fn": 29,
+    "tp": 74,
+    "precision": 0.524822695035461,
+    "recall": 0.7184466019417476,
+    "f1": 0.6065573770491803,
+    "cost": 54900
+  },
+  "class_balance": {
+    "0": 1886,
+    "1": 514
+  },
+  "split_sizes": [
+    1440,
+    480,
+    480
+  ],
+  "baseline": {
+    "accuracy": 0.7854166666666667,
+    "f1": 0.0
+  },
+  "tree_depth_sweep": [
+    {
+      "depth": 1,
+      "train_accuracy": 0.8145833333333333,
+      "validation_f1": 0.43386243386243384
+    },
+    {
+      "depth": 2,
+      "train_accuracy": 0.8319444444444445,
+      "validation_f1": 0.4129032258064516
+    },
+    {
+      "depth": 3,
+      "train_accuracy": 0.8388888888888889,
+      "validation_f1": 0.40764331210191085
+    },
+    {
+      "depth": 4,
+      "train_accuracy": 0.84375,
+      "validation_f1": 0.42168674698795183
+    },
+    {
+      "depth": 5,
+      "train_accuracy": 0.8625,
+      "validation_f1": 0.5288461538461539
+    },
+    {
+      "depth": 6,
+      "train_accuracy": 0.8826388888888889,
+      "validation_f1": 0.5446009389671361
+    },
+    {
+      "depth": 7,
+      "train_accuracy": 0.9076388888888889,
+      "validation_f1": 0.4880382775119617
+    },
+    {
+      "depth": 8,
+      "train_accuracy": 0.9243055555555556,
+      "validation_f1": 0.4892703862660944
+    },
+    {
+      "depth": 9,
+      "train_accuracy": 0.94375,
+      "validation_f1": 0.46788990825688076
+    },
+    {
+      "depth": 10,
+      "train_accuracy": 0.9569444444444445,
+      "validation_f1": 0.44036697247706424
+    }
+  ],
+  "leakage_experiment": {
+    "with_leakage": {
+      "accuracy": 0.9833333333333333,
+      "f1": 0.9611650485436893
+    },
+    "without_leakage": {
+      "accuracy": 0.8229166666666666,
+      "f1": 0.5142857142857142
+    }
+  },
+  "preprocessing": {
+    "output_feature_count": 31,
+    "median_age_train": 38.0,
+    "scaler_mean_tenure_train": 22.65277777777778,
+    "full_data_mean_tenure": 22.46,
+    "top_random_forest_features": [
+      [
+        "num__support_calls_90d",
+        0.19612241003586522
+      ],
+      [
+        "num__recency_days",
+        0.09064598085253882
+      ],
+      [
+        "num__tenure_months",
+        0.08184598227173234
+      ],
+      [
+        "num__n_success_6m",
+        0.07859055738299943
+      ],
+      [
+        "num__hd_hours_per_week",
+        0.06680165501038611
+      ]
+    ]
+  },
+  "logistic_coefficient_examples": {
+    "num__support_calls_90d": 1.074682134912793,
+    "num__tenure_months": -0.5111594532404532,
+    "num__n_failed_6m": 0.21107427482189195
+  },
+  "simple_models": {
+    "logistic": {
+      "accuracy": 0.8333333333333334,
+      "precision": 0.6455696202531646,
+      "recall": 0.49514563106796117,
+      "f1": 0.5604395604395604
+    },
+    "decision_tree": {
+      "train_accuracy": 1.0,
+      "validation_f1": 0.4594594594594595
+    },
+    "random_forest": {
+      "train_accuracy": 1.0,
+      "validation_f1": 0.5142857142857142
+    }
+  },
+  "test_both_tuned_models": {
+    "logistic": {
+      "tn": 275,
+      "fp": 102,
+      "fn": 17,
+      "tp": 86,
+      "precision": 0.4574468085106383,
+      "recall": 0.8349514563106796,
+      "f1": 0.5910652920962199,
+      "cost": 51000
+    },
+    "random_forest": {
+      "tn": 310,
+      "fp": 67,
+      "fn": 29,
+      "tp": 74,
+      "precision": 0.524822695035461,
+      "recall": 0.7184466019417476,
+      "f1": 0.6065573770491803,
+      "cost": 54900
+    }
+  }
+}

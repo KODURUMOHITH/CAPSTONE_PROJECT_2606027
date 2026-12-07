@@ -1,0 +1,121 @@
+{
+  "audit": {
+    "subscribers_shape": [
+      2415,
+      17
+    ],
+    "subscriber_duplicates": 15,
+    "subscriber_missing": {
+      "subscriber_id": 0,
+      "city": 0,
+      "plan_id": 0,
+      "tenure_months": 0,
+      "age": 99,
+      "payment_mode": 116,
+      "auto_renew": 0,
+      "add_on_count": 0,
+      "monthly_recharge_inr": 0,
+      "hours_watched_per_week": 0,
+      "hd_hours_per_week": 0,
+      "sports_hours_per_week": 0,
+      "channels_watched": 0,
+      "support_calls_90d": 0,
+      "closure_request_logged": 0,
+      "next_cycle_recharge_inr": 516,
+      "churned": 0
+    },
+    "subscriber_missing_pct": {
+      "subscriber_id": 0.0,
+      "city": 0.0,
+      "plan_id": 0.0,
+      "tenure_months": 0.0,
+      "age": 4.1,
+      "payment_mode": 4.8,
+      "auto_renew": 0.0,
+      "add_on_count": 0.0,
+      "monthly_recharge_inr": 0.0,
+      "hours_watched_per_week": 0.0,
+      "hd_hours_per_week": 0.0,
+      "sports_hours_per_week": 0.0,
+      "channels_watched": 0.0,
+      "support_calls_90d": 0.0,
+      "closure_request_logged": 0.0,
+      "next_cycle_recharge_inr": 21.37,
+      "churned": 0.0
+    },
+    "subscriber_dtypes": {
+      "subscriber_id": "object",
+      "city": "object",
+      "plan_id": "object",
+      "tenure_months": "int64",
+      "age": "float64",
+      "payment_mode": "object",
+      "auto_renew": "object",
+      "add_on_count": "int64",
+      "monthly_recharge_inr": "int64",
+      "hours_watched_per_week": "float64",
+      "hd_hours_per_week": "float64",
+      "sports_hours_per_week": "float64",
+      "channels_watched": "int64",
+      "support_calls_90d": "int64",
+      "closure_request_logged": "object",
+      "next_cycle_recharge_inr": "float64",
+      "churned": "int64"
+    },
+    "recharges_shape": [
+      13055,
+      6
+    ],
+    "recharge_duplicates": 60,
+    "recharge_missing": {
+      "recharge_id": 0,
+      "subscriber_id": 0,
+      "recharge_date": 0,
+      "amount_inr": 0,
+      "status": 0,
+      "channel": 0
+    },
+    "recharge_missing_pct": {
+      "recharge_id": 0.0,
+      "subscriber_id": 0.0,
+      "recharge_date": 0.0,
+      "amount_inr": 0.0,
+      "status": 0.0,
+      "channel": 0.0
+    },
+    "recharge_dtypes": {
+      "recharge_id": "object",
+      "subscriber_id": "object",
+      "recharge_date": "object",
+      "amount_inr": "object",
+      "status": "object",
+      "channel": "object"
+    }
+  },
+  "clean_subscriber_rows": 2400,
+  "clean_recharge_rows": 12985,
+  "rebuilt_amounts": 364,
+  "city_counts": {
+    "Mumbai": 524,
+    "Delhi": 436,
+    "Chennai": 391,
+    "Bengaluru": 386,
+    "Hyderabad": 262,
+    "Pune": 245,
+    "Kolkata": 156
+  },
+  "auto_renew_counts": {
+    "No": 1355,
+    "Yes": 1045
+  },
+  "age_missing_after_clean": 104,
+  "payment_missing_after_clean": 114,
+  "churn_count": 514,
+  "churn_rate": 0.21416666666666667,
+  "recharge_status_counts": {
+    "success": 11442,
+    "failed": 1422,
+    "pending": 121
+  },
+  "successful_amount_sum": 6457573.0
+}

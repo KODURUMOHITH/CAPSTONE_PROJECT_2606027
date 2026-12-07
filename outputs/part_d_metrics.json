@@ -1,0 +1,117 @@
+{
+  "client_demos": {
+    "missing_auth": "LLM request failed with HTTP 401",
+    "wrong_url": "LLM request failed with HTTP 404",
+    "truncation": "length (see warning)",
+    "no_memory_alone": "I do not know your name.",
+    "memory_in_messages": "Your name is Asha.",
+    "retry_demo": {
+      "successful_requests": 30,
+      "total_post_calls": 33,
+      "recovered_rate_limits": 3
+    }
+  },
+  "classification": {
+    "weak": {
+      "valid": 0,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "zero_shot": {
+      "valid": 146,
+      "correct": 123,
+      "accuracy": 0.8424657534246576
+    },
+    "few_shot": {
+      "valid": 146,
+      "correct": 142,
+      "accuracy": 0.9726027397260274
+    },
+    "few_shot_errors": [
+      {
+        "ticket_id": "T0041",
+        "true_category": "plan_change",
+        "few_shot": "billing"
+      },
+      {
+        "ticket_id": "T0094",
+        "true_category": "cancellation",
+        "few_shot": "signal"
+      },
+      {
+        "ticket_id": "T0110",
+        "true_category": "signal",
+        "few_shot": "cancellation"
+      },
+      {
+        "ticket_id": "T0136",
+        "true_category": "signal",
+        "few_shot": "cancellation"
+      }
+    ]
+  },
+  "extraction": {
+    "status_counts": {
+      "valid": 146,
+      "manual_review": 4
+    },
+    "attempt_counts": {
+      "1": 118,
+      "2": 28,
+      "3": 4
+    },
+    "first_attempt_failures": {
+      "invalid_json": 16,
+      "urgency_out_of_range": 6,
+      "invalid_category": 10
+    },
+    "valid_refund_true": 31,
+    "null_subscriber": 75,
+    "pydantic_demo": {
+      "urgency_string_3_converted_to": 3,
+      "urgency_9_errors": [
+        {
+          "field": "urgency",
+          "type": "less_than_equal"
+        }
+      ],
+      "category_refund_errors": [
+        {
+          "field": "category",
+          "type": "literal_error"
+        }
+      ]
+    }
+  },
+  "rag": {
+    "chunk_count_400": 13,
+    "chunk_count_200": 25,
+    "answerable_top1": 12,
+    "top3_hits": 12,
+    "keyword_baseline_top1": 9,
+    "answerable_similarity_range_proxy": [
+      0.4,
+      0.4
+    ],
+    "unanswerable_similarity_range_proxy": [
+      0.0,
+      0.09255479617303553
+    ],
+    "grounded_fallbacks": 4,
+    "small_chunk_fact_hits": 9,
+    "small_chunk_grounded_fact_hits": 5
+  },
+  "retention_briefs": {
+    "valid": 15,
+    "risk_bands": {
+      "High": 14,
+      "Medium": 1
+    },
+    "actions": {
+      "Offer a free add-on pack for 2 months.": 6,
+      "Offer an auto-renew setup call and a 7 day grace extension.": 4,
+      "Offer a loyalty discount of 15 percent on the next three recharges.": 4,
+      "No retention offer applies; keep monitoring the account.": 1
+    }
+  }
+}

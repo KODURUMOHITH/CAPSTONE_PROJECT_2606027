@@ -1,0 +1,201 @@
+{
+  "chosen_k": 4,
+  "kmeans_table": [
+    {
+      "k": 2,
+      "inertia": 3728.218940329595,
+      "silhouette": 0.4199240208026058
+    },
+    {
+      "k": 3,
+      "inertia": 2812.95840287088,
+      "silhouette": 0.3463761200943379
+    },
+    {
+      "k": 4,
+      "inertia": 2193.933175025371,
+      "silhouette": 0.3400109580284944
+    },
+    {
+      "k": 5,
+      "inertia": 1781.092127878505,
+      "silhouette": 0.3433652794755344
+    },
+    {
+      "k": 6,
+      "inertia": 1502.4758191592905,
+      "silhouette": 0.34402889184125757
+    },
+    {
+      "k": 7,
+      "inertia": 1292.8304309709115,
+      "silhouette": 0.3638109368290012
+    },
+    {
+      "k": 8,
+      "inertia": 1191.4168779480924,
+      "silhouette": 0.3355320518462635
+    }
+  ],
+  "correlation_matrix": {
+    "hours_watched_per_week": {
+      "hours_watched_per_week": 1.0,
+      "hd_hours_per_week": 0.9788028063238217,
+      "sports_hours_per_week": 0.9469007133701174,
+      "channels_watched": 0.9378396051698829
+    },
+    "hd_hours_per_week": {
+      "hours_watched_per_week": 0.9788028063238217,
+      "hd_hours_per_week": 1.0,
+      "sports_hours_per_week": 0.9266893059580039,
+      "channels_watched": 0.9208447778701108
+    },
+    "sports_hours_per_week": {
+      "hours_watched_per_week": 0.9469007133701174,
+      "hd_hours_per_week": 0.9266893059580039,
+      "sports_hours_per_week": 1.0,
+      "channels_watched": 0.8913728774497703
+    },
+    "channels_watched": {
+      "hours_watched_per_week": 0.9378396051698829,
+      "hd_hours_per_week": 0.9208447778701108,
+      "sports_hours_per_week": 0.8913728774497703,
+      "channels_watched": 1.0
+    }
+  },
+  "correlation_pairs_gt_0_9": [
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "hd_hours_per_week",
+      "correlation": 0.9788028063238217
+    },
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "sports_hours_per_week",
+      "correlation": 0.9469007133701174
+    },
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "channels_watched",
+      "correlation": 0.9378396051698829
+    },
+    {
+      "feature_1": "hd_hours_per_week",
+      "feature_2": "sports_hours_per_week",
+      "correlation": 0.9266893059580039
+    },
+    {
+      "feature_1": "hd_hours_per_week",
+      "feature_2": "channels_watched",
+      "correlation": 0.9208447778701108
+    }
+  ],
+  "stability": {
+    "Linear": {
+      "coefficients": [
+        -5.731494761514313,
+        -1.7121639243987217,
+        -4.838557009348349,
+        -7.736449235337262,
+        -4.7334685271530414
+      ],
+      "population_std": 1.9451437152262696
+    },
+    "Ridge30": {
+      "coefficients": [
+        13.259815780935432,
+        15.553739622958513,
+        13.581189317537183,
+        13.023673462044146,
+        13.78605450139018
+      ],
+      "population_std": 0.8955216720008168
+    }
+  },
+  "cluster_profiles": [
+    {
+      "segment_id": 0,
+      "size": 593,
+      "tenure": 23.58347386172007,
+      "hours": 7.077065767284991,
+      "monthly_recharge": 301.3254637436762,
+      "churn_rate": 0.224283305227656,
+      "segment_name": "Budget Light Viewers",
+      "recommended_action": "Affordable plan fit and add-on review"
+    },
+    {
+      "segment_id": 1,
+      "size": 543,
+      "tenure": 34.16206261510129,
+      "hours": 22.238858195211787,
+      "monthly_recharge": 559.7274401473296,
+      "churn_rate": 0.13443830570902393,
+      "segment_name": "Established Family Viewers",
+      "recommended_action": "Loyalty engagement and family-pack recommendations"
+    },
+    {
+      "segment_id": 2,
+      "size": 480,
+      "tenure": 34.202083333333334,
+      "hours": 33.638958333333335,
+      "monthly_recharge": 942.3229166666666,
+      "churn_rate": 0.10625,
+      "segment_name": "Premium Enthusiasts",
+      "recommended_action": "Premium loyalty and service care"
+    },
+    {
+      "segment_id": 3,
+      "size": 784,
+      "tenure": 6.316326530612245,
+      "hours": 14.85076530612245,
+      "monthly_recharge": 513.5076530612245,
+      "churn_rate": 0.3278061224489796,
+      "segment_name": "At-Risk New Joiners",
+      "recommended_action": "Onboarding support and recharge assistance"
+    }
+  ],
+  "at_risk_segment": 3,
+  "premium_segment": 2,
+  "new_subscriber_distances": [
+    1.708266475802958,
+    2.09366501097796,
+    3.1170353547743073,
+    0.1529471858536735
+  ],
+  "new_subscriber_segment": 3,
+  "kmeans_predict": 3,
+  "regression": [
+    {
+      "model": "Linear",
+      "alpha": null,
+      "cv_r2": 0.9941145199647703,
+      "test_r2": 0.9929951843387628,
+      "mae": 20.15673505980179,
+      "rmse": 24.701480538036595
+    },
+    {
+      "model": "Ridge",
+      "alpha": 0.01,
+      "cv_r2": 0.9941145214761355,
+      "test_r2": 0.9929954387100552,
+      "mae": 20.156357101031677,
+      "rmse": 24.70103203197457
+    },
+    {
+      "model": "Lasso",
+      "alpha": 0.1,
+      "cv_r2": 0.9941211630059918,
+      "test_r2": 0.9930250563326836,
+      "mae": 20.113493930121134,
+      "rmse": 24.64875460862647
+    }
+  ],
+  "lasso_zero_coefficients": [
+    "tenure_months",
+    "hours_watched_per_week",
+    "channels_watched"
+  ],
+  "priority_sum": 8716.530696338821,
+  "priority_churned": 12,
+  "priority_count": 15
+}
